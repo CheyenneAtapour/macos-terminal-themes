@@ -51,13 +51,13 @@ overwritten) until you quit and reopen it.
 ## Applet Installation
 
 Run `./tools/setup.sh` (see [Prerequisites](#prerequisites)) - it already launches
-`tools/Random Terminal Theme.app` for you once as its last step.
+`tools/Popcorn Terminal.app` for you once as its last step.
 
 From then on, either:
 
-- Double click `tools/Random Terminal Theme.app` any time you want a random theme, or
+- Double click `tools/Popcorn Terminal.app` any time you want a random theme, or
 - Pin it to the Dock:
-  1. Drag `tools/Random Terminal Theme.app` from Finder onto your `Applications` folder (or
+  1. Drag `tools/Popcorn Terminal.app` from Finder onto your `Applications` folder (or
      its shortcut in the Finder sidebar).
   2. Open `/Applications` in Finder and drag the app's icon onto the Dock, dropping it
      anywhere to the right of the divider line (next to your other apps).
@@ -94,6 +94,19 @@ preview image using the following steps:
 _Note_: preview will be generated using [ANSI Escape Sequences][3]
 
 [3]: http://tldp.org/HOWTO/Bash-Prompt-HOWTO/x329.html
+
+
+### Regenerate the Applet Icon
+
+The popcorn icon on `tools/Popcorn Terminal.app` is drawn in code rather than
+stored as a source image. To change it, edit `tools/make-icon.swift` and
+re-render every size Apple asks for:
+
+```sh
+$ swiftc -o /tmp/make-icon tools/make-icon.swift
+$ /tmp/make-icon "tools/Popcorn Terminal.app/Contents/Resources/popcorn.icns"
+$ codesign --force --deep -s - "tools/Popcorn Terminal.app"
+```
 
 
 ## Screenshots

@@ -20,7 +20,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-APP="$REPO_ROOT/tools/Random Terminal Theme.app"
+APP="$REPO_ROOT/tools/Popcorn Terminal.app"
 
 # --- 1. Shell color output ---
 

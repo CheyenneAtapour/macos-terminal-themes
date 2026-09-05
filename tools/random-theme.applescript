@@ -5,7 +5,7 @@
 -- there too (e.g. to see them all in Terminal > Settings > Profiles).
 --
 -- Compiled with:
---   osacompile -o "tools/Random Terminal Theme.app" tools/random-theme.applescript
+--   osacompile -o "tools/Popcorn Terminal.app" tools/random-theme.applescript
 
 -- Resolve themes/ relative to this app's own location (repo-root/tools/this.app),
 -- so it works regardless of where the repo was cloned to. Falls back to a fixed
