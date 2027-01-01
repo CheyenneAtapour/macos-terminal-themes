@@ -16,8 +16,8 @@ use framework "AppKit"
 use scripting additions
 
 -- Odds (0.0-1.0) of generating a fully random theme instead of picking one
--- from themes/. 1.0 = always generate.
-property generatedThemeChance : 1.0
+-- from themes/. 0.05 = about 1 window in 20; 1.0 = always generate.
+property generatedThemeChance : 0.05
 
 -- Every color setting a Terminal profile has.
 property colorKeys : {"BackgroundColor", "TextColor", "TextBoldColor", "CursorColor", "SelectionColor", ¬
